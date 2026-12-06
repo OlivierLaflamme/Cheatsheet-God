@@ -681,3 +681,6 @@ http://www.spy-hunter.com/Database_Pen_Testing_ISSA_March_25_V2.pdf
 Http://perishablepress.com/press/2006/01/10/stupid-htaccess-tricks/   
 
 
+
+## VULNERABILITY LOOKUP MCP
+- [MITRE CVE AWG Records MCP](https://www.mcpstamp.com/free-servers/mitre-cve-awg-records-mcp/) - Free zero-auth Model Context Protocol server for official MITRE CVE records and vulnerability metadata.
